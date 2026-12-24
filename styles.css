@@ -106,7 +106,6 @@
   .ba .handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(16,42,63,.2);pointer-events:none}
   .ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:var(--ink);pointer-events:none}
   .ba .lbl{position:absolute;top:14px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(16,42,63,.78);color:#fff}
-  .ba .lbl.note{top:auto;bottom:14px;left:14px}
   .ba .lbl.l{left:14px}.ba .lbl.r{right:14px;background:var(--water)}
   @media(max-width:860px){.reveal-grid{grid-template-columns:1fr;gap:28px}}
 
