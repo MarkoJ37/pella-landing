@@ -100,10 +100,9 @@
   /* ---------- signature: before/after ---------- */
   .reveal-sec{background:linear-gradient(180deg,var(--paper) 0%,var(--water-soft) 100%)}
   .reveal-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:48px;align-items:center}
-  .ba{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/2;user-select:none;cursor:ew-resize}
+  .ba{position:relative;border-radius:20px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:3/2;user-select:none;touch-action:pan-y;cursor:ew-resize}
   .ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-  .ba .before{filter:blur(3px) saturate(.7) brightness(1.04);clip-path:inset(0 50% 0 0)}
-  .ba .fog{position:absolute;inset:0;background:linear-gradient(120deg,rgba(255,255,255,.55),rgba(210,225,230,.35));clip-path:inset(0 50% 0 0);pointer-events:none;mix-blend-mode:screen}
+  .ba .before{clip-path:inset(0 50% 0 0)}
   .ba .handle{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;box-shadow:0 0 0 1px rgba(16,42,63,.2);pointer-events:none}
   .ba .knob{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:44px;height:44px;border-radius:50%;background:#fff;box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;color:var(--ink);pointer-events:none}
   .ba .lbl{position:absolute;top:14px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:rgba(16,42,63,.78);color:#fff}

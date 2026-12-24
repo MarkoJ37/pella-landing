@@ -3,7 +3,6 @@
     const ba = document.getElementById('ba');
     if(!ba) return;
     const before = ba.querySelector('.before');
-    const fog = ba.querySelector('.fog');
     const handle = ba.querySelector('.handle');
     const knob = ba.querySelector('.knob');
     let dragging = false;
@@ -12,7 +11,6 @@
       let p = ((clientX - r.left) / r.width) * 100;
       p = Math.max(4, Math.min(96, p));
       before.style.clipPath = `inset(0 ${100-p}% 0 0)`;
-      fog.style.clipPath = `inset(0 ${100-p}% 0 0)`;
       handle.style.left = p + '%';
       knob.style.left = p + '%';
     }
