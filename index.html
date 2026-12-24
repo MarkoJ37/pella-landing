@@ -20,84 +20,37 @@
 </head>
 <body>
 
-<div class="topbar">Besplatna dostava za porudžbine od 2 seta • <b>Plaćanje pouzećem</b> • Isporuka 2–4 dana</div>
+<div class="topbar">Besplatna dostava od 2 seta. Plaćaš kuriru, pouzećem.</div>
 
 <header>
   <div class="wrap nav">
-    <div class="brand">
-      <svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" fill="#3a9bc4"/><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" stroke="#102a3f" stroke-width="1.2"/><path d="M11 19a4 4 0 0 0 4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
-      <span>Pella<small>čista površina, bez hemije</small></span>
-    </div>
-    <a href="#poruci" class="btn">Poruči odmah</a>
+    <a href="#vrh" class="brand"><svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" fill="#3a9bc4"/><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" stroke="#102a3f" stroke-width="1.2"/><path d="M11 19a4 4 0 0 0 4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg> Pella</a>
+    <a href="#poruci" class="btn btn--small">Poruči</a>
   </div>
 </header>
 
-<!-- HERO -->
+<main id="vrh">
+
 <section class="hero">
   <div class="wrap hero-grid">
-    <div>
-      <span class="eyebrow">Set od 3 mikrofiber krpe · 40×60 cm</span>
-      <h1>Čist sjaj. <em>Samo voda.</em><br>Nula hemije.</h1>
-      <p class="lead">Jedna krpa, sve površine u kući — staklo, ekrani, hrom, drvo, auto. Bez tragova, bez mirisa, bez sredstava.</p>
-      <div class="price-line">
-        <span class="price-old">1.500 rsd</span>
-        <span class="price-now">1.199 rsd</span>
-        <span class="price-badge">−20%</span>
-      </div>
-      <div class="hero-cta">
-        <a href="#poruci" class="btn btn--water">Poruči set →</a>
-        <a href="#kako" class="btn" style="background:transparent;color:var(--ink);border:1.5px solid var(--line)">Kako radi</a>
-      </div>
-      <div class="microtrust">
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Plaćate kuriru</span>
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> 30 dana garancija</span>
-        <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Traje godinama</span>
-      </div>
+    <div class="hero-text">
+      <h1>Čist sjaj. Samo voda.</h1>
+      <p class="lead">Set od 3 mikrofiber krpe za staklo, ekrane, slavine, nameštaj i auto. Bez sprejeva i bez tragova.</p>
+      <p class="price"><b>1.199 rsd</b> <s>1.500 rsd</s></p>
+      <a href="#poruci" class="btn" id="hero-cta">Poruči pouzećem</a>
+      <p class="small">Dostava za 1 set je 430 rsd, od 2 seta je besplatna. Imaš 30 dana za povraćaj novca.</p>
     </div>
-    <div class="hero-media">
-      <video id="hero-video" src="./assets/demo.mp4" poster="./assets/demo-poster.jpg" playsinline preload="metadata"></video>
-      <button type="button" class="media-tag" id="hero-play">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
-        Pogledaj krpu na delu
-      </button>
-    </div>
+    <img class="hero-img" src="./assets/tri-krpe.webp" width="1500" height="1000" alt="Set od tri Pella mikrofiber krpe: bela, siva i plava" fetchpriority="high">
   </div>
 </section>
 
-<!-- CLAIMS -->
-<div class="claims">
-  <div class="wrap">
-    <div class="claim"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2C12 2 5 8.5 5 14a7 7 0 0 0 14 0c0-5.5-7-12-7-12Z" stroke="currentColor" stroke-width="1.7"/></svg><div><b>Samo voda</b><span>Bez deterdženata i hemije</span></div></div>
-    <div class="claim"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="3" y="4" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.7"/><path d="M3 9h18" stroke="currentColor" stroke-width="1.7"/></svg><div><b>Sve površine</b><span>Staklo, ekran, hrom, auto</span></div></div>
-    <div class="claim"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 12a8 8 0 1 1 16 0 8 8 0 0 1-16 0Z" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><div><b>Traje godinama</b><span>Perite i koristite ponovo</span></div></div>
-    <div class="claim"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3Z" stroke="currentColor" stroke-width="1.7"/></svg><div><b>Bez tragova</b><span>Sjaj bez mrlja i vlakana</span></div></div>
-  </div>
-</div>
-
-<!-- PROBLEM -->
-<section class="problem">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Poznato?</span>
-      <h2>Čistiš, a tragovi i dalje tu.</h2>
-      <p>Gomila sredstava ispod sudopere, miris hemije po kući, i staklo koje nikad nije skroz čisto. Postoji jednostavniji način.</p>
-    </div>
-    <div class="problem-grid">
-      <div class="prob-card"><span class="n">Sprejevi i hemija</span><h3>Skupo i naporno</h3><p>Kupuješ sredstvo za svaku površinu — jedno za staklo, drugo za pločice, treće za nameštaj.</p></div>
-      <div class="prob-card"><span class="n">Papirni ubrusi</span><h3>Ostaju vlakna i tragovi</h3><p>Bacaš ih stalno, a staklo i ekrani ostanu zamućeni i puni sitnih dlačica.</p></div>
-      <div class="prob-card"><span class="n">Obične krpe</span><h3>Razmazuju prljavštinu</h3><p>Više razmazuju nego što čiste, pa isti deo brišeš tri puta i opet nije kako treba.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- SIGNATURE: before/after -->
 <section class="reveal-sec" id="kako">
   <div class="wrap reveal-grid">
     <div>
-      <span class="eyebrow">Pella razlika</span>
-      <h2 style="font-size:clamp(28px,3.6vw,42px);color:var(--ink);margin-top:14px">Prevuci i vidi razliku.</h2>
-      <p style="color:var(--muted);font-size:17px;margin-top:16px">Sa jedne strane zamućeno staklo, sa druge — savršen sjaj. Gusto tkanje mikrofibera skuplja prljavštinu i mast umesto da ih razmazuje. Dovoljna je samo voda.</p>
-      <a href="#poruci" class="btn btn--water" style="margin-top:26px">Želim ovaj sjaj →</a>
+      <p class="kicker">Pella razlika</p>
+      <h2>Prevuci i vidi razliku.</h2>
+      <p class="lead">Sa jedne strane zamućeno staklo, sa druge — savršen sjaj. Gusto tkanje mikrofibera skuplja prljavštinu i mast umesto da ih razmazuje. Dovoljna je samo voda.</p>
+      <a href="#poruci" class="btn">Želim ovaj sjaj →</a>
     </div>
     <div class="ba" id="ba">
       <img class="after" src="./assets/staklo-posle.webp" alt="Isti prozor posle čišćenja, bez tragova" loading="lazy">
@@ -110,210 +63,142 @@
   </div>
 </section>
 
-<!-- HOW TO USE -->
 <section>
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Za 3 koraka</span>
-      <h2>Toliko je jednostavno.</h2>
+  <div class="wrap demo-grid">
+    <div class="demo-media">
+      <video id="hero-video" src="./assets/demo.mp4" poster="./assets/demo-kadar.jpg" playsinline preload="none"></video>
+      <button type="button" class="play" id="hero-play">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+        Pogledaj krpu na delu
+      </button>
     </div>
-    <div class="steps">
-      <div class="step"><div class="num">01</div><h3>Nakvasi krpu</h3><p>Samo malo vode — bez ijednog sredstva ni spreja.</p></div>
-      <div class="step"><div class="num">02</div><h3>Prebriši površinu</h3><p>Staklo, ekran, slavinu, sto, tablu automobila — bilo šta.</p></div>
-      <div class="step"><div class="num">03</div><h3>Ispolji sjaj</h3><p>Bez tragova i vlakana. Krpu opereš i koristiš iznova godinama.</p></div>
+    <div>
+      <h2>Nakvasi, prebriši, gotovo.</h2>
+      <ol class="steps">
+        <li><h3>Nakvasi krpu</h3><p>Malo vode i dobro je iscedi. Sredstvo ti ne treba.</p></li>
+        <li><h3>Prebriši površinu</h3><p>Prozor, ploču, retrovizor, sto ili slavinu.</p></li>
+        <li><h3>Operi i koristi ponovo</h3><p>Pereš je na 40 °C. Traje godinama, pa ne kupuješ stalno papir i sprejeve.</p></li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- GALLERY -->
 <section class="gallery">
   <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Za svaki dom</span>
-      <h2>Jedan set. Cela kuća.</h2>
-      <p>Tri krpe u setu — po jedna uvek pri ruci u kuhinji, kupatilu i autu.</p>
-    </div>
+    <h2>Jedan set. Cela kuća.</h2>
+    <p class="lead">Tri krpe, po jedna za kuhinju, kupatilo i auto.</p>
     <div class="gal-grid">
-      <figure><img src="./assets/prozor.jpeg" alt="Čišćenje prozora"><figcaption>Prozori i staklo</figcaption></figure>
-      <figure><img src="./assets/sto.jpeg" alt="Stakleni sto"><figcaption>Nameštaj</figcaption></figure>
-      <figure><img src="./assets/casa.jpeg" alt="Čaše"><figcaption>Čaše bez tragova</figcaption></figure>
+      <figure><img src="./assets/prozor.webp" width="1300" height="867" alt="Žena briše prozor Pella krpom" loading="lazy"><figcaption>Prozori i ogledala</figcaption></figure>
+      <figure><img src="./assets/sto.webp" width="1000" height="667" alt="Brisanje staklenog stola" loading="lazy"><figcaption>Sto i nameštaj</figcaption></figure>
+      <figure><img src="./assets/casa.webp" width="1000" height="667" alt="Čista čaša pored tri Pella krpe" loading="lazy"><figcaption>Čaše bez tragova</figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- OFFER -->
-<section id="poruci-anchor">
+<section class="review">
   <div class="wrap">
-    <div class="sec-head" style="text-align:center;margin-left:auto;margin-right:auto">
-      <span class="eyebrow">Izaberi svoj set</span>
-      <h2>Što više uzmeš, više uštediš.</h2>
-      <p style="margin-left:auto;margin-right:auto">Cena po setu pada sa količinom. Od 2 seta — dostava je besplatna.</p>
-    </div>
-    <div class="offer-grid">
-      <div class="plan">
-        <h3>1 set</h3><div class="qty">3 krpe · 40×60 cm · + 430 rsd dostava</div>
-        <div class="pp"><span class="now">1.199 rsd</span><span class="old">1.500</span></div>
-        <div class="per">ukupno 1.629 rsd sa dostavom</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Set od 3 krpe</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Plaćanje pouzećem</li>
-        </ul>
-        <a href="#poruci" class="btn btn--block" data-plan="1 set — 1.199 rsd + 430 dostava" style="background:transparent;color:var(--ink);border:1.5px solid var(--ink)">Izaberi</a>
-      </div>
-      <div class="plan pop">
-        <span class="tag">Naš predlog</span>
-        <h3>2 seta</h3><div class="qty">6 krpi · ušteda 399 rsd</div>
-        <div class="pp"><span class="now">1.999 rsd</span><span class="old">2.398</span></div>
-        <div class="per">oko 1.000 rsd po setu · gratis dostava</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> 6 krpi (2 seta)</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> <b>Besplatna dostava</b></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> 30 dana garancija</li>
-        </ul>
-        <a href="#poruci" class="btn btn--water btn--block" data-plan="2 seta — 1.999 rsd">Izaberi</a>
-      </div>
-      <div class="plan">
-        <span class="tag" style="background:var(--gold)">Najbolja vrednost</span>
-        <h3>3 seta</h3><div class="qty">9 krpi · ušteda 898 rsd</div>
-        <div class="pp"><span class="now">2.699 rsd</span><span class="old">3.597</span></div>
-        <div class="per">900 rsd po setu · gratis dostava</div>
-        <ul>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> 9 krpi (3 seta)</li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> <b>Besplatna dostava</b></li>
-          <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="m5 13 4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Idealno za poklon</li>
-        </ul>
-        <a href="#poruci" class="btn btn--block" data-plan="3 seta — 2.699 rsd" style="background:transparent;color:var(--ink);border:1.5px solid var(--ink)">Izaberi</a>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- REVIEWS -->
-<section class="reviews">
-  <div class="wrap">
-    <div class="sec-head">
-      <span class="eyebrow">Iskustva kupaca</span>
-      <h2>Iz prve ruke.</h2>
-    </div>
-    <blockquote class="rev-quote">
+    <h2>Iz prve ruke</h2>
+    <blockquote>
       <p>„Površine stvarno ostaju besprekorne bez suvišnog napora i bez bilo kakvog sredstva za čišćenje!“</p>
       <footer>Selma, potvrđena kupovina, avgust 2024.</footer>
     </blockquote>
   </div>
 </section>
 
-<!-- ORDER -->
 <section class="order" id="poruci">
   <div class="wrap order-grid">
-    <div class="order-benefits">
-      <span class="eyebrow">Poruči za 30 sekundi</span>
-      <h2 style="font-size:clamp(28px,3.6vw,40px);margin-top:14px">Plaćaš tek kad ti stigne.</h2>
-      <ul class="ob-list">
-        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><rect x="2" y="7" width="14" height="10" rx="1.5" stroke="currentColor" stroke-width="1.7"/><path d="M16 10h3l3 3v4h-6" stroke="currentColor" stroke-width="1.7"/><circle cx="6" cy="18" r="2" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="18" r="2" stroke="currentColor" stroke-width="1.7"/></svg></span><div><b>Isporuka 2–4 radna dana</b><span>Dostava kurirskom službom širom Srbije</span></div></li>
-        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2l7 3v6c0 4.5-3 8-7 11-4-3-7-6.5-7-11V5l7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Plaćanje pouzećem</b><span>Novac dajete kuriru kad preuzmete paket</span></div></li>
-        <li><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1 1 9 9" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/><path d="M3 12v5h5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>30 dana garancija</b><span>Ako niste zadovoljni — vraćamo novac</span></div></li>
+    <div class="order-text">
+      <h2>Izaberi set i poruči.</h2>
+      <p class="lead">Ne plaćaš ništa unapred. Prvo te pozovemo da potvrdiš, a novac daješ kuriru kad paket stigne.</p>
+      <div class="order-more">
+      <ul class="facts">
+        <li>Isporuka 2–4 radna dana širom Srbije</li>
+        <li>30 dana za povraćaj novca</li>
+        <li>Besplatna dostava od 2 seta</li>
       </ul>
-      <p style="color:var(--muted);font-size:14px">Radije poručuješ telefonom?</p>
-      <a href="viber://chat?number=%2B381654527017" class="viber"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.9 2 3 5.3 3 9.7c0 2 .9 3.8 2.4 5.2L5 19l3.3-1.6c1.1.4 2.4.6 3.7.6 5.1 0 9-3.3 9-7.7S17.1 2 12 2Z"/></svg> Viber / poziv: 065 452 7017</a>
+      <p>Lakše ti je telefonom?<br><a href="tel:+381654527017">Pozovi 065 452 7017</a> ili <a href="viber://chat?number=%2B381654527017">piši na Viber</a></p>
+      </div>
     </div>
 
     <div class="order-form">
       <form id="pella-form">
-        <h3 style="font-family:'Fraunces',serif;font-size:23px;color:var(--ink);margin-bottom:6px">Popuni porudžbinu</h3>
-        <p style="font-size:13.5px;color:var(--muted);margin-bottom:22px">Pozovemo te da potvrdiš pre slanja.</p>
-        <div class="field">
-          <label for="paket">Izaberi paket</label>
-          <select id="paket" name="paket" required>
-            <option value="2 seta — 1.999 rsd" selected>2 seta (6 krpi) — 1.999 rsd · gratis dostava ★</option>
-            <option value="1 set — 1.199 rsd + 430 dostava">1 set (3 krpe) — 1.199 rsd + 430 rsd dostava</option>
-            <option value="3 seta — 2.699 rsd">3 seta (9 krpi) — 2.699 rsd · gratis dostava</option>
-          </select>
-        </div>
-        <div class="field"><label for="ime">Ime i prezime</label><input id="ime" name="ime" required placeholder="npr. Jelena Marković"></div>
-        <div class="field"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" required placeholder="06x xxx xxxx"></div>
+        <fieldset>
+          <legend>Koliko setova?</legend>
+            <label class="pack">
+              <input type="radio" name="paket" value="1 set — 1.199 rsd + 430 dostava" required>
+              <span class="pack-name"><b>1 set</b></span>
+              <span class="pack-price"><b>1.199 rsd</b> <s>1.500</s></span>
+              <span class="pack-note">3 krpe, dostava 430 rsd</span>
+            </label>
+            <label class="pack">
+              <input type="radio" name="paket" value="2 seta — 1.999 rsd" checked required>
+              <span class="pack-name"><b>2 seta</b> <em>Naš predlog</em></span>
+              <span class="pack-price"><b>1.999 rsd</b> <s>2.398</s></span>
+              <span class="pack-note">6 krpi, besplatna dostava</span>
+            </label>
+            <label class="pack">
+              <input type="radio" name="paket" value="3 seta — 2.699 rsd" required>
+              <span class="pack-name"><b>3 seta</b></span>
+              <span class="pack-price"><b>2.699 rsd</b> <s>3.597</s></span>
+              <span class="pack-note">9 krpi, besplatna dostava</span>
+            </label>
+        </fieldset>
+        <div class="field"><label for="ime">Ime i prezime</label><input id="ime" name="ime" required autocomplete="name"></div>
+        <div class="field"><label for="tel">Telefon</label><input id="tel" name="tel" type="tel" required autocomplete="tel" placeholder="06x xxx xxxx"></div>
+        <div class="field"><label for="adresa">Ulica i broj</label><input id="adresa" name="adresa" required autocomplete="street-address"></div>
         <div class="row2">
-          <div class="field"><label for="grad">Grad</label><input id="grad" name="grad" required placeholder="Beograd"></div>
-          <div class="field"><label for="posta">Poštanski broj</label><input id="posta" name="posta" placeholder="11000"></div>
+          <div class="field"><label for="grad">Grad</label><input id="grad" name="grad" required autocomplete="address-level2"></div>
+          <div class="field"><label for="posta">Poštanski broj</label><input id="posta" name="posta" inputmode="numeric" autocomplete="postal-code"></div>
         </div>
-        <div class="field"><label for="adresa">Adresa (ulica i broj)</label><input id="adresa" name="adresa" required placeholder="Ulica i broj"></div>
         <div class="hp" aria-hidden="true"><label for="website">Ne popunjavaj ovo polje</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
-        <div class="cod-note">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 2l7 3v6c0 4.5-3 8-7 11-4-3-7-6.5-7-11V5l7-3Z" stroke="currentColor" stroke-width="1.7"/><path d="m9 12 2 2 4-4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Ne plaćaš ništa unapred. Iznos dajete kuriru pri preuzimanju.</span>
-        </div>
-        <button type="submit" class="btn btn--water btn--block">Poruči pouzećem →</button>
-        <p class="privacy">Podatke koristimo samo da potvrdimo i isporučimo porudžbinu.</p>
+        <p class="total" aria-live="polite">Kuriru plaćaš <b id="ukupno">1.999 rsd</b></p>
+        <button type="submit" class="btn btn--block">Poruči pouzećem</button>
+        <p class="small">Podatke koristimo samo da potvrdimo i isporučimo porudžbinu.</p>
         <div class="form-err" id="form-err" role="alert" hidden>
           <b>Porudžbina nije poslata.</b>
           <p>Došlo je do greške u vezi. Pokušaj ponovo ili nas pozovi — primamo porudžbinu telefonom.</p>
           <a href="tel:+381654527017">Pozovi 065 452 7017</a>
         </div>
-        <!-- Prikazuje se samo dok ORDER_ENDPOINT nije postavljen (demo/preview). -->
         <div class="form-demo" id="form-demo" role="status" hidden>
           <b>Demo prikaz</b>
           <p>Forma još nije povezana sa sistemom porudžbina — podaci se ne šalju. Povezuje se kad se postavi Google Sheet i Worker.</p>
         </div>
       </form>
-      <div class="form-ok" id="form-ok">
+      <div class="form-ok" id="form-ok" role="status">
         <svg width="52" height="52" viewBox="0 0 24 24" fill="none" style="margin:0 auto"><circle cx="12" cy="12" r="10" stroke="#3a9bc4" stroke-width="1.7"/><path d="m8 12 3 3 5-6" stroke="#3a9bc4" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <div class="big">Porudžbina primljena!</div>
-        <p style="color:var(--muted)">Zovemo te uskoro na broj koji si ostavila da potvrdimo detalje.</p>
+        <h3>Porudžbina primljena!</h3>
+        <p>Uskoro te zovemo da potvrdimo detalje.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- FAQ -->
-<section>
-  <div class="wrap">
-    <div class="sec-head" style="text-align:center;margin:0 auto 44px">
-      <span class="eyebrow">Česta pitanja</span>
-      <h2>Sve što te zanima.</h2>
-    </div>
+<section class="faq">
+  <div class="wrap faq-grid">
+    <h2>Česta pitanja</h2>
     <div class="faq-list">
-      <details open><summary>Da li stvarno radi samo sa vodom?<span class="plus">+</span></summary><p>Da. Gusto tkanje mikrofibera skuplja prljavštinu, mast i prašinu bez sredstava. Za tvrdokorne mrlje možeš dodati kap deterdženta, ali za svakodnevno čišćenje dovoljna je voda.</p></details>
-      <details><summary>Na kojim površinama mogu da je koristim?<span class="plus">+</span></summary><p>Staklo, ogledala, ekrani (TV, telefon, laptop), slavine i hrom, nameštaj, pločice, šoferšajbna i enterijer automobila. U setu su 3 krpe pa jednu možeš odvojiti za auto.</p></details>
-      <details><summary>Kako se plaća i koliko traje dostava?<span class="plus">+</span></summary><p>Plaćaš pouzećem — kuriru pri preuzimanju. Isporuka je 2–4 radna dana širom Srbije. Za 2 i više setova dostava je besplatna, a za 1 set košta 430 rsd.</p></details>
-      <details><summary>Koliko dugo traje krpa?<span class="plus">+</span></summary><p>Perete je na 40°C i koristite iznova. Uz normalnu upotrebu traje godinama i ne gubi svojstva.</p></details>
-      <details><summary>Šta ako nisam zadovoljna?<span class="plus">+</span></summary><p>Imaš 30 dana garancije. Ako te krpa ne oduševi, vraćamo ti novac.</p></details>
+      <details open><summary>Da li stvarno radi samo sa vodom?<span class="plus" aria-hidden="true">+</span></summary><p>Da. Gusto tkanje mikrofibera skuplja prljavštinu, mast i prašinu bez sredstava. Za tvrdokorne mrlje možeš dodati kap deterdženta, ali za svakodnevno čišćenje dovoljna je voda.</p></details>
+      <details><summary>Na kojim površinama mogu da je koristim?<span class="plus" aria-hidden="true">+</span></summary><p>Staklo, ogledala, ekrani (TV, telefon, laptop), slavine i hrom, nameštaj, pločice, šoferšajbna i enterijer automobila. U setu su 3 krpe pa jednu možeš odvojiti za auto.</p></details>
+      <details><summary>Kako se plaća i koliko traje dostava?<span class="plus" aria-hidden="true">+</span></summary><p>Plaćaš kuriru kad preuzmeš paket. Isporuka je 2–4 radna dana širom Srbije. Za 2 i više setova dostava je besplatna, a za 1 set košta 430 rsd.</p></details>
+      <details><summary>Koliko dugo traje krpa?<span class="plus" aria-hidden="true">+</span></summary><p>Pereš je na 40 °C i koristiš iznova. Uz normalnu upotrebu traje godinama i ne gubi svojstva.</p></details>
+      <details><summary>Šta ako mi se ne dopadne?<span class="plus" aria-hidden="true">+</span></summary><p>Imaš 30 dana garancije. Vratiš krpe, a mi ti vratimo novac.</p></details>
     </div>
   </div>
 </section>
+</main>
 
-<!-- FOOTER -->
-<footer>
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <div class="brand" style="font-size:26px">
-          <svg width="28" height="28" viewBox="0 0 30 30" fill="none"><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" fill="#3a9bc4"/><path d="M11 19a4 4 0 0 0 4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg>
-          Pella
-        </div>
-        <p style="max-width:34ch">Čista površina, bez hemije. Mikrofiber krpe za dom, kancelariju i automobil.</p>
-      </div>
-      <div>
-        <h4>Kupovina</h4>
-        <a href="#poruci">Poruči set</a>
-        <a href="#kako">Kako radi</a>
-        <a href="#poruci-anchor">Cene i paketi</a>
-      </div>
-      <div>
-        <h4>Kontakt</h4>
-        <a href="viber://chat?number=%2B381654527017">Viber: 065 452 7017</a>
-        <a href="tel:+381654527017">Telefon: 065 452 7017</a>
-      </div>
-    </div>
-    <div class="legal">
-      Pella · Trgovina na malo preko interneta · Isporuka širom Srbije uz plaćanje pouzećem.<br>
-      © 2026 Pella. Sva prava zadržana. · Prodavac: TEDY ECOMMERCE, PIB 114195571, MB 67391357
-    </div>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="brand"><svg width="30" height="30" viewBox="0 0 30 30" fill="none"><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" fill="#3a9bc4"/><path d="M15 3C15 3 6 12 6 19a9 9 0 0 0 18 0c0-7-9-16-9-16Z" stroke="#102a3f" stroke-width="1.2"/><path d="M11 19a4 4 0 0 0 4 4" stroke="#fff" stroke-width="1.6" stroke-linecap="round"/></svg> Pella</div>
+    <p>Mikrofiber krpe za dom, posao i auto. Isporuka širom Srbije, plaćanje pouzećem.</p>
+    <p><a href="tel:+381654527017">065 452 7017</a><br><a href="viber://chat?number=%2B381654527017">Viber</a></p>
+    <p class="legal">Prodavac: TEDY ECOMMERCE, PIB 114195571, MB 67391357<br>© 2026 Pella</p>
   </div>
 </footer>
 
-<!-- STICKY MOBILE CTA -->
-<div class="sticky-cta">
-  <div class="p">Set od 3 krpe<b>od 1.199 rsd</b></div>
-  <a href="#poruci" class="btn btn--water">Poruči →</a>
+<div class="sticky-cta" id="sticky-cta" hidden>
+  <p>Set od 3 krpe <b>1.199 rsd</b></p>
+  <a href="#poruci" class="btn">Poruči</a>
 </div>
 
 <script src="./script.js" defer></script>

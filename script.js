@@ -38,14 +38,27 @@
     video.addEventListener('ended', ()=>{ play.hidden = false; video.currentTime = 0; });
   })();
 
-  // Plan buttons -> preselect package + scroll
-  document.querySelectorAll('[data-plan]').forEach(b=>{
-    b.addEventListener('click', ()=>{
-      const sel = document.getElementById('paket');
-      const val = b.getAttribute('data-plan');
-      [...sel.options].forEach(o=>{ if(o.value===val) sel.value=val; });
+  // Iznos koji kupac daje kuriru: cena paketa + dostava iz vrednosti ("1.199 rsd + 430 dostava")
+  (function(){
+    const out = document.getElementById('ukupno');
+    const show = () => {
+      const v = document.querySelector('[name="paket"]:checked').value.split('—')[1];
+      const sum = v.match(/[\d.]+/g).reduce((s, n)=> s + Number(n.replace(/\./g, '')), 0);
+      out.textContent = sum.toLocaleString('de-DE') + ' rsd';
+    };
+    document.querySelectorAll('[name="paket"]').forEach(r=> r.addEventListener('change', show));
+    show();
+  })();
+
+  // Lepljivo dugme se vidi samo kad na ekranu nema ni glavnog dugmeta ni forme
+  (function(){
+    const visible = new Set();
+    const io = new IntersectionObserver(es=>{
+      es.forEach(e=> visible[e.isIntersecting ? 'add' : 'delete'](e.target));
+      document.getElementById('sticky-cta').hidden = visible.size > 0;
     });
-  });
+    ['hero-cta', 'poruci'].forEach(id=> io.observe(document.getElementById(id)));
+  })();
 
   // ---- Slanje porudžbine ----
   // Apps Script Web App URL (.../exec). Kad krenu reklame, zameniti Worker URL-om (worker/) zbog Meta CAPI.
