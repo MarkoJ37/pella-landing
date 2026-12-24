@@ -40,47 +40,6 @@
     video.addEventListener('ended', ()=>{ play.hidden = false; video.currentTime = 0; });
   })();
 
-  // Recenzije — slider screenshot-ova
-  (function(){
-    const slider = document.getElementById('rev-slider');
-    if(!slider) return;
-    const track = slider.querySelector('.rev-track');
-    const slides = [...track.children];
-    const dots = slider.querySelector('.rev-dots');
-    if(slides.length < 2) return;
-
-    slides.forEach((_, i)=>{
-      const d = document.createElement('button');
-      d.type = 'button';
-      d.className = 'rev-dot';
-      d.setAttribute('aria-label', `Recenzija ${i+1}`);
-      d.addEventListener('click', ()=> scrollTo(i));
-      dots.appendChild(d);
-    });
-
-    const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
-    const index = () => Math.round(track.scrollLeft / step());
-    const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-    function scrollTo(i){
-      const max = slides.length - 1;
-      i = Math.max(0, Math.min(max, i));
-      track.scrollTo({ left: i * step(), behavior: reduced ? 'auto' : 'smooth' });
-    }
-    function sync(){
-      const i = index();
-      [...dots.children].forEach((d, n)=> d.setAttribute('aria-current', n === i ? 'true' : 'false'));
-      slider.querySelector('.rev-nav.prev').disabled = track.scrollLeft < 8;
-      slider.querySelector('.rev-nav.next').disabled = track.scrollLeft > track.scrollWidth - track.clientWidth - 8;
-    }
-
-    slider.querySelector('.rev-nav.prev').addEventListener('click', ()=> scrollTo(index() - 1));
-    slider.querySelector('.rev-nav.next').addEventListener('click', ()=> scrollTo(index() + 1));
-    track.addEventListener('scroll', ()=>{ clearTimeout(track._t); track._t = setTimeout(sync, 80); }, {passive:true});
-    window.addEventListener('resize', sync);
-    sync();
-  })();
-
   // Plan buttons -> preselect package + scroll
   document.querySelectorAll('[data-plan]').forEach(b=>{
     b.addEventListener('click', ()=>{
@@ -91,10 +50,8 @@
   });
 
   // ---- Slanje porudžbine ----
-  // TODO: postavi ORDER_ENDPOINT pre live-a.
-  // Preporuka: Cloudflare Worker URL (worker/) — dodaje CORS, šalje Meta CAPI event
-  // i prosleđuje porudžbinu Apps Script-u (Sheet + Telegram).
-  const ORDER_ENDPOINT = ''; // npr. 'https://pella-capi.<tvoj>.workers.dev'
+  // Apps Script Web App URL (.../exec). Kad krenu reklame, zameniti Worker URL-om (worker/) zbog Meta CAPI.
+  const ORDER_ENDPOINT = ''; // npr. 'https://script.google.com/macros/s/.../exec'
 
   (function(){
     const form = document.getElementById('pella-form');
@@ -141,7 +98,8 @@
       try {
         const res = await fetch(ORDER_ENDPOINT, {
           method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
+          // text/plain: bez CORS preflight-a, koji Apps Script ne podržava
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
           body: JSON.stringify({
             ...data,
             // COD: submit je Lead. Pravi Purchase ide server-side kad kurir potvrdi isporuku

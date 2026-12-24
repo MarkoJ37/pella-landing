@@ -13,7 +13,7 @@ Prima porudžbine sa landing forme → upisuje u Google Sheet + šalje Telegram 
    - Execute as: **Me**
    - Who has access: **Anyone**
    - Copy **Web app URL** (`.../exec`).
-5. Taj URL ide u Worker kao secret `APPS_SCRIPT_URL` (ne direktno u `script.js` — vidi CORS niže).
+5. Bez Worker-a (v1): taj URL ide u `script.js` → `ORDER_ENDPOINT`. Sa Worker-om: ide u Worker kao secret `APPS_SCRIPT_URL`.
 6. Za Purchase pri isporuci popuni još i `WORKER_URL` i `SERVER_TOKEN` u `Code.gs`
    (`SERVER_TOKEN` mora biti isti string kao secret na Worker-u).
 
@@ -34,5 +34,5 @@ Kolone: `Vreme | Paket | Iznos | Ime | Telefon | Grad | Pošta | Adresa | Status
 `EventID` dolazi sa stranice i vezuje Lead i Purchase za istu porudžbinu — ne brisati.
 
 ## Napomena o CORS
-Apps Script Web App ne vraća CORS header-e pouzdano, a stranici je odgovor potreban da bi znala
-da li je porudžbina stvarno upisana. Zato forma gađa **Cloudflare Worker**, a Worker prosleđuje ovamo.
+Forma šalje `text/plain`, pa pregledač ne traži CORS preflight koji Apps Script ne podržava.
+Worker je potreban tek za Meta CAPI.

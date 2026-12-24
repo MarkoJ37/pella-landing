@@ -12,6 +12,7 @@
 // ---- KONFIG ----
 const SHEET_ID = 'PASTE_SHEET_ID';           // ID Google Sheet-a (iz URL-a)
 const SHEET_NAME = 'Porudzbine';
+const EMAIL_ZA_PORUDZBINE = '';               // prazno = email naloga koji radi deploy; više adresa odvoji zarezom
 const TELEGRAM_TOKEN = 'PASTE_BOT_TOKEN';    // od @BotFather
 const TELEGRAM_CHAT_ID = 'PASTE_CHAT_ID';    // tvoj chat/grupa id
 const WORKER_URL = 'PASTE_WORKER_URL';       // https://pella-capi.<tvoj>.workers.dev
@@ -25,23 +26,27 @@ const STATUSI = ['Nova', 'Potvrđena', 'Poslata', 'Isporučeno', 'Odbijeno', 'Ot
 function doPost(e) {
   try {
     const data = JSON.parse(e.postData.contents);
+    if (!data.ime || !data.tel || !data.adresa) return json({ ok: false, error: 'nedostaju podaci' });
+    // Apostrof: Sheet čuva kao tekst (nula u telefonu ostaje, unos kupca ne postaje formula).
+    const txt = v => "'" + String(v || '').slice(0, 300);
     const sheet = getSheet();
 
     sheet.appendRow([
       new Date(),
-      data.paket || '',
+      txt(data.paket),
       Number(data.value) || 0,
-      data.ime || '',
-      data.tel || '',
-      data.grad || '',
-      data.posta || '',
-      data.adresa || '',
+      txt(data.ime),
+      txt(data.tel),
+      txt(data.grad),
+      txt(data.posta),
+      txt(data.adresa),
       'Nova',
-      data.event_id || '',
+      txt(data.event_id),
       ''
     ]);
 
-    notifyTelegram(data);
+    // Porudžbina je već upisana: greška u obaveštenju ne sme kupcu da prikaže neuspeh.
+    [notifyEmail, notifyTelegram].forEach(f => { try { f(data); } catch (err) { console.error(err); } });
     return json({ ok: true });
   } catch (err) {
     return json({ ok: false, error: String(err) });
@@ -59,6 +64,14 @@ function getSheet() {
       .setDataValidation(SpreadsheetApp.newDataValidation().requireValueInList(STATUSI).build());
   }
   return sheet;
+}
+
+function notifyEmail(d) {
+  MailApp.sendEmail(
+    EMAIL_ZA_PORUDZBINE || Session.getEffectiveUser().getEmail(),
+    'Nova Pella porudžbina: ' + d.paket,
+    [d.paket, d.ime, d.tel, d.adresa, (d.posta || '') + ' ' + (d.grad || '')].join('\n')
+  );
 }
 
 function notifyTelegram(d) {
