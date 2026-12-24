@@ -49,7 +49,7 @@
 
   // ---- Slanje porudžbine ----
   // Apps Script Web App URL (.../exec). Kad krenu reklame, zameniti Worker URL-om (worker/) zbog Meta CAPI.
-  const ORDER_ENDPOINT = ''; // npr. 'https://script.google.com/macros/s/.../exec'
+  const ORDER_ENDPOINT = 'https://script.google.com/macros/s/AKfycbwXUyTiw1tSx05RcrL66SkgI9qu8af171FbcakjeQPgBqsLsj0l2XOhGgEo5Uggc065/exec';
 
   (function(){
     const form = document.getElementById('pella-form');
